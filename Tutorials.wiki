@@ -1,0 +1,10 @@
+#summary A list of Closure Compiler tutorials/demos that are neat.
+
+=== English ===
+  * [http://code.google.com/closure/compiler/docs/overview.html Official Tutorial]
+  * [http://blog.bolinfest.com/2009/11/calling-closure-compiler-from-java.html Calling the Closure Compiler from Java] by Michael Bolin (Michael writes a lot about Closure Compiler at [http://blog.bolinfest.com/ The Bolinfest Changeblog])
+  * [http://calendar.perfplanet.com/2010/coding-better-object-oriented-javascript-with-closure-compiler Coding Better Object-Oriented JavaScript with Closure Compiler]
+  * [http://shop.oreilly.com/product/0636920001416.do Closure: The Definitive Guide] (book)
+
+=== Russian ===
+  * http://javascript.ru/optimize/google-closure-compiler by Ilia Kantor

@@ -1,0 +1,29 @@
+#summary Projects related to Closure Compiler.
+
+[http://www.mozilla.org/rhino/ Rhino] - An implementation of JavaScript written in Java. Closure Compiler uses Rhino to parse JavaScript and attach JSDoc comments to our syntax tree.
+
+===Build Tools that use Closure Compiler===
+
+[https://github.com/dcodeIO/ClosureCompiler.js ClosureCompiler.js] - A package for running Closure Compiler under Node.js
+
+[https://github.com/jlgrock/ClosureJavascriptFramework Closure Javascript Framework] - A Maven plugin for running Closure Compiler on JavaScript code.
+
+[https://github.com/dturnbull/closure-script Closure Script] - Build tools for recompiling JavaScript on refresh and showing warnings in the browser's console. Provides good Ruby bindings.
+
+[https://github.com/Steida/este este] - JavaScript Framework and Dev Stack build on Google Closure Tools with CoffeeScript support
+
+[https://github.com/zgrossbart/jslim JSlim] - Builds optimized versions of common library code.
+
+[http://plovr.com/ Plovr] - A server for recompiling JavaScript on the fly with Closure Compiler, for rapid development. Also tries to make it easy to get started with Closure Library and Templates.
+
+[http://code.google.com/p/relief/ Relief] - A Rails-like Framework to help you set up a lot of the boilerplate of a Closure-based project and get coding quickly.
+
+[http://code.google.com/p/wro4j/ Web Resource Optimizer for Java] - A Java API that makes it easier to serve and minimize resources. Supports many different tools, including Closure Compiler, UglifyJs, YUI, CoffeeScript, and more.
+
+===Other Languages that Compile to JavaScript===
+
+[https://github.com/clojure/clojurescript ClojureScript] - An implementation of Lisp that compiles down to JavaScript compatible with Closure Compiler's advanced mode. 
+
+[https://github.com/kripken/emscripten emscripten] - A LLVM to JavaScript cross compiler that optionally uses Closure Compiler's advanced mode to reduce code size.
+
+[https://developers.google.com/web-toolkit/ Google Web Toolkit] - A Java to JavaScript tool set that optionally uses the Closure Compiler to further reduce code size.  
