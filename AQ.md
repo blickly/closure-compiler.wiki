@@ -1,5 +1,8 @@
 # Frequently asked questions.
 
+* Replaced by TOC
+{:toc}
+
 <wiki:toc max_depth="3" />
 
 Let us know if you have one that you'd like to add!
